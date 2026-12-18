@@ -19,3 +19,6 @@ Mevcut Worker'ı değiştirmeden önce yedek alın. Repo köküne `worker.js`, `
 
 ## Görseller
 Futbolcu portreleri Wikipedia REST özetlerinden istemci tarafında yüklenir; erişilemeyen görseller isim baş harfleriyle gösterilir. Kulüp/ülke armaları bu pakette henüz eşleştirilmiş değildir. Bu nedenle armaların tamamının mevcut olduğu iddia edilmez.
+
+## Illustrated footballer portraits
+The game ships with 70 locally hosted, custom-generated portrait illustrations in `public/assets/players/`. The browser uses the local portrait map in `public/app.js`; it does not fetch player photos from Wikipedia or other third-party image hosts.
