@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Ben Kimim? · ket4 Games</title>
+    <meta
+      name="description"
+      content="2–8 arkadaş, 24 kart, tek tahmin. Odanı aç, arkadaşlarını davet et ve gizli kartını bul."
+    />
+    <meta name="theme-color" content="#0e0820" />
+    <link rel="icon" href="/assets/mystery.webp" />
+    <link
+      rel="preload"
+      href="/fonts/barlow-condensed-latin-800-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/styles.css?v=45" />
+    <script type="module" src="/app.js?v=45"></script>
+  </head>
+  <body data-phase="home">
+    <header id="site">
+      <a
+        class="brand"
+        id="brand"
+        href="/"
+        aria-label="ket4 Games · Ana sayfa"
+        title="Ana sayfa"
+        ><img width="154" height="77" src="/assets/brand.webp" alt="ket4 Games"
+      /></a>
+      <div id="matchMeta" class="meta"></div>
+      <nav id="nav" aria-label="Oyun menüsü"></nav>
+    </header>
+    <main id="app"><p class="loading" role="status">Oyun yükleniyor…</p></main>
+    <footer id="foot"></footer>
+    <dialog id="modal" aria-labelledby="modal-title"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <noscript>Oyunu açmak için tarayıcında JavaScript’i etkinleştir.</noscript>
+  </body>
+</html>
